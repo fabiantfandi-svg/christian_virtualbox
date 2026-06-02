@@ -11,6 +11,7 @@ inventario_repuestos = [
 
 @app.route('/')
 def index():
+    sabotaje = 1 / 0
     return jsonify({
         "status": "Online",
         "mensaje": "Servidor de Fabian Torres configurado exitosamente"
